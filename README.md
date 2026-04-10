@@ -23,7 +23,7 @@ Supported by deep liquidity pools, U2DT provides a reliable and fixed-value medi
 *   **Role:** Core Utility / Payment Settlement Token
 *   **Target Network:** Polygon (POL) Mainnet
 *   **Standard:** ERC-20
-*   *Contract Address: (To be announced upon final mainnet deployment)*
+*   **Contract Address:** `0x8c55b4693DCe29EB499a85cbf370692d76Eb9d06`
 
 ## 💼 Use Cases on the Platform
 
